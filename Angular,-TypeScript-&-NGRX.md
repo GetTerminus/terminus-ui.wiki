@@ -17,6 +17,10 @@
 - [Visual Rx Examples](http://rxmarbles.com/)
 - [Taking Advantage of Observables in Angular](https://blog.thoughtram.io/angular/2016/01/06/taking-advantage-of-observables-in-angular2.html)
 - [Configurable Reactive Forms in Angular with dynamic components](https://toddmotto.com/angular-dynamic-components-forms)
+- [Angular performance checklist](https://github.com/mgechev/angular-performance-checklist/blob/master/readme.md)
+- [Angular FlexLayout](https://github.com/angular/flex-layout)
+- [Preloading NGRX store route guards](https://toddmotto.com/preloading-ngrx-store-route-guards)
+- [NGRX patterns and techniques](https://blog.nrwl.io/ngrx-patterns-and-techniques-f46126e2b1e5)
 
 ### TypeScript
 
@@ -37,3 +41,4 @@
 - [NG2 File Upload](https://github.com/valor-software/ng2-file-upload)
 - [Normalizr](https://github.com/paularmstrong/normalizr)
 - [ImmutableJS](https://facebook.github.io/immutable-js)
+- [Creating your own application template for Angular CLI](https://medium.com/@feloy/creating-your-own-application-template-for-angular-cli-95e22319cc24)
