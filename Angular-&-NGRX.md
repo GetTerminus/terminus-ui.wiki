@@ -11,3 +11,4 @@
 - [Tackling state](https://vsavkin.com/managing-state-in-angular-2-applications-caf78d123d02)
 - [Intro to Redux with TypeScript and Angular 2](http://blog.ng-book.com/introduction-to-redux-with-typescript-and-angular-2)
 - [Migrating from v2 to v4](https://github.com/ngrx/platform/blob/master/MIGRATION.md)
+- [Querying a normalized state with RXJS in Angular](https://netbasal.com/querying-a-normalized-state-with-rxjs-in-angular-71ecd7ca25b4)
