@@ -7,6 +7,13 @@
 - [Interface Inventory](http://bradfrost.com/blog/post/interface-inventory)
 - [Design System Sprint 2: One Color Palette to Rule them All](https://medium.com/@marcintreder/design-system-sprint-2-one-color-palette-to-rule-them-all-d0114ed1f659)
 - [Terminus (v1) UI Inventory](https://drive.google.com/file/d/0B0JoJ9EB3N3xajhJYW4ySVViNHM/view?ths=true)
+- [I made this, does it go in the system?](https://medium.com/eightshapes-llc/i-made-this-does-it-go-in-the-system-3b67b9894531)
+- [Using design systems for fast design and consistent rapid iteration](https://medium.com/@racheleblank/using-design-systems-for-fast-design-consistency-rapid-iteration-5a96a0309642)
+- [6 Must reads for building and leading a product design team](http://firstround.com/review/our-6-must-reads-for-building-and-leading-a-product-design-team/)
+- [Integrating animation into a design system](https://alistapart.com/article/integrating-animation-into-a-design-system)
+- [50 things you probably forgot to design](https://medium.com/ux-power-tools/50-things-you-probably-forgot-to-design-7a288b0ef914)
+- [Building a visual language](https://airbnb.design/building-a-visual-language)
+- [An introduction to interaction flows](https://uxplanet.org/an-introduction-to-interaction-flows-a4f783402529)
 
 # Examples
 
