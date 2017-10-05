@@ -2,6 +2,6 @@
 - [UI Style Docs](https://getterminus.github.io/terminus-ui/styleguide/nuclides.html)
 - [Terminus UI on NPM](https://www.npmjs.com/package/@terminus/ui)
 - [CodeCov Report](https://codecov.io/gh/GetTerminus/terminus-ui)
-- [README](https://github.com/GetTerminus/terminus-ui/blob/master/README.md)
+- [UI README](https://github.com/GetTerminus/terminus-ui/blob/master/README.md)
 - [Useful Tools](https://github.com/GetTerminus/terminus/wiki/Tools)
 - [Angular Material Components](https://material.angular.io/components)
