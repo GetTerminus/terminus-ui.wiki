@@ -5,3 +5,4 @@
 - [CodeCov Report](https://codecov.io/gh/GetTerminus/terminus-ui)
 - [Useful Tools](https://github.com/GetTerminus/terminus/wiki/Tools)
 - [Angular Material Components](https://material.angular.io/components)
+- [HTML Cheatsheet](https://medium.com/level-up-web/the-mega-html5-cheatsheet-e8c479b1c521)
