@@ -1,6 +1,6 @@
 - [Why should Terminus build a UI library?](https://github.com/GetTerminus/terminus-ui/wiki/Why-build-this-UI-library)
 - [Building a design language](https://github.com/GetTerminus/terminus-ui/wiki/Building-a-Design-Language)
-- [Angular & NGRX](https://github.com/GetTerminus/terminus-ui/wiki/Angular-&-NGRX)
+- [Angular, TypeScript & NGRX](https://github.com/GetTerminus/terminus-ui/wiki/Angular,-TypeScript-&-NGRX)
 - [Styling (CSS/SCSS)](https://github.com/GetTerminus/terminus-ui/wiki/Styling)
 - [Testing](https://github.com/GetTerminus/terminus-ui/wiki/Testing)
 - [Examples of existing styleguides](https://github.com/GetTerminus/terminus-ui/wiki/Styleguide-Examples)
