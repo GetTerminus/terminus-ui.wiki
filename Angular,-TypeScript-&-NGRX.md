@@ -21,6 +21,9 @@
 - [Angular FlexLayout](https://github.com/angular/flex-layout)
 - [Preloading NGRX store route guards](https://toddmotto.com/preloading-ngrx-store-route-guards)
 - [NGRX patterns and techniques](https://blog.nrwl.io/ngrx-patterns-and-techniques-f46126e2b1e5)
+- [NgContainer and NgTemplateOutlet](https://blog.angular-university.io/angular-ng-template-ng-container-ngtemplateoutlet)
+- [Reusable components with NgTemplateOutlet](https://alligator.io/angular/reusable-components-ngtemplateoutlet)
+
 
 ### TypeScript
 
