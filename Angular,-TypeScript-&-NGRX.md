@@ -18,6 +18,11 @@
 - [Taking Advantage of Observables in Angular](https://blog.thoughtram.io/angular/2016/01/06/taking-advantage-of-observables-in-angular2.html)
 - [Configurable Reactive Forms in Angular with dynamic components](https://toddmotto.com/angular-dynamic-components-forms)
 
+### TypeScript
+
+- [Advanced TypeScript](https://app.pluralsight.com/library/courses/typescript-advanced)
+- [Understanding Lookup Types in TS](https://egghead.io/lessons/understand-lookup-types-in-typescript)
+- [TypeScript playground](https://www.typescriptlang.org/play/index.html)
 
 ### Possible Resources
 
