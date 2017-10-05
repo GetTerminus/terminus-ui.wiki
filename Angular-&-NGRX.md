@@ -17,7 +17,6 @@
 - [Visual Rx Examples](http://rxmarbles.com/)
 - [Taking Advantage of Observables in Angular](https://blog.thoughtram.io/angular/2016/01/06/taking-advantage-of-observables-in-angular2.html)
 - [Configurable Reactive Forms in Angular with dynamic components](https://toddmotto.com/angular-dynamic-components-forms)
-- [Normalizr](https://github.com/paularmstrong/normalizr)
 
 
 ### Possible Resources
@@ -31,3 +30,5 @@
   - [BriteCharts](https://eventbrite.github.io/britecharts)
 - [NGX Messages](https://github.com/DmitryEfimenko/ngx-messages)
 - [NG2 File Upload](https://github.com/valor-software/ng2-file-upload)
+- [Normalizr](https://github.com/paularmstrong/normalizr)
+- [ImmutableJS](https://facebook.github.io/immutable-js)
