@@ -1,6 +1,7 @@
 # Unit
 
 - [Test a component inside a test host component](https://angular.io/docs/ts/latest/guide/testing.html#!#test-a-component-inside-a-test-host-component)
+- [Jasmine Docs](https://jasmine.github.io/2.0/introduction.html)
 - Jest
   - [Testing Angular Faster with Jest](https://www.xfive.co/blog/testing-angular-faster-jest/)
   - [Jest Preset Angular](https://github.com/thymikee/jest-preset-angular)
@@ -21,3 +22,11 @@
 - [Headless Chrome](https://developers.google.com/web/updates/2017/04/headless-chrome)
 - [How we automate mobile and web projects at Shyp with CircleCI](https://circleci.com/blog/how-we-automate-mobile-and-web-projects-at-shyp-with-circleci)
 - [Testing your frontend code - visual testing](https://hackernoon.com/testing-your-frontend-code-part-v-visual-testing-935864cfb5c7)
+
+
+### Possible Resources
+
+- [Angular HTTP Mock](https://www.npmjs.com/package/@generalov/angular-http-mock)
+- [NGX Easy Test](https://github.com/NetanelBasal/ngx-easy-test)
+- [Jasmine Utils](https://github.com/mjeanroy/jasmine-utils)
+- [TS Mocks](https://www.npmjs.com/package/ts-mocks)
