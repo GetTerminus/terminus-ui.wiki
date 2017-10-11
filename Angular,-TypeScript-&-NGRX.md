@@ -24,6 +24,7 @@
 - [NgContainer and NgTemplateOutlet](https://blog.angular-university.io/angular-ng-template-ng-container-ngtemplateoutlet)
 - [Reusable components with NgTemplateOutlet](https://alligator.io/angular/reusable-components-ngtemplateoutlet)
 - [Template ref dynamic scoping](http://blog.mgechev.com/2017/10/01/angular-template-ref-dynamic-scoping-custom-templates)
+- [Angular AoT Dos and Don'ts](https://github.com/rangle/angular-2-aot-sandbox)
 
 ### TypeScript
 
