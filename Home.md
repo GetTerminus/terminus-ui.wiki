@@ -9,7 +9,7 @@
 
 ### Viewing on .Ninja
 
-- Navigate to `backend.angular.terminus.ninja`
+- Navigate to `backend-angular.terminus.ninja`
 - Chrome will show you a security warning
   - Click 'Advanced'
   - Click 'Proceed'
