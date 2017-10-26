@@ -10,3 +10,4 @@
 - [Yelp](https://www.yelp.com/styleguide)
 - [Starbucks](https://www.starbucks.com/static/reference/styleguide/)
 - [Nacho (Trello)](https://design.trello.com)
+- [Fluent (Microsoft)](https://docs.microsoft.com/en-us/windows/uwp/fluent-design-system/)
