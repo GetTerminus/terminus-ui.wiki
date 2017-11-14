@@ -11,3 +11,5 @@
 - [Starbucks](https://www.starbucks.com/static/reference/styleguide/)
 - [Nacho (Trello)](https://design.trello.com)
 - [Fluent (Microsoft)](https://docs.microsoft.com/en-us/windows/uwp/fluent-design-system/)
+- [Vue Design System](https://vueds.com/)
+- [Redgate](http://honeycomb.red-gate.com/)
