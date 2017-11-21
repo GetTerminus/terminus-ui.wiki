@@ -1,6 +1,6 @@
 - [Home](https://github.com/GetTerminus/terminus-ui/wiki
 - [UI README](https://github.com/GetTerminus/terminus-ui/blob/master/README.md)
-- [UI Application Docs](https://getterminus.github.io/terminus-ui/typescript/index.html) :link:
+- [UI Application Docs](https://getterminus.github.io/terminus-ui/typescript/index.html) ❐
 - [UI Style Docs](https://getterminus.github.io/terminus-ui/styleguide/nuclides.html) :link:
 - [Terminus UI on NPM](https://www.npmjs.com/package/@terminus/ui) :link:
 - [CodeCov Report](https://codecov.io/gh/GetTerminus/terminus-ui) :link:
