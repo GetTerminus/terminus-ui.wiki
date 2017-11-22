@@ -1,3 +1,43 @@
+## Developing
+
+```bash
+# Install, build and link dependencies
+$ yarn run setup
+
+# Start the demo project and watch demo and lib files for changes
+$ yarn run start
+
+# Generate TypeScript and SCSS docs
+$ yarn run docs
+
+# Update the README table of contents
+$ yarn run docs:toc
+
+# Build the library
+$ yarn run build
+
+# Test JiT and AoT integration
+$ yarn run integration
+
+# Run TypeScript and SCSS linters
+$ yarn run lint
+
+# Run all TypeScript tests
+$ yarn run test
+```
+
+> Check [package.json][pkg-json] for all available commands
+
+
+### Demos
+
+1. `yarn install && yarn run start`
+2. Navigate to `http://localhost:4300/components/`
+3. Select a component from the menu
+
+![select a demo component][component-demo-screenshot]
+
+
 ### Branching
 
 Note: `master` is **always deployable**.
