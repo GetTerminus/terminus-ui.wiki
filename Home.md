@@ -5,3 +5,4 @@
 - [Testing](https://github.com/GetTerminus/terminus-ui/wiki/Testing)
 - [Examples of existing styleguides](https://github.com/GetTerminus/terminus-ui/wiki/Styleguide-Examples)
 - [Helpful Tools](https://github.com/GetTerminus/terminus-ui/wiki/Helpful-Tools)
+- [Development Workflow](https://github.com/GetTerminus/terminus-ui/wiki/Development-Workflow)
