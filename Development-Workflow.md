@@ -38,6 +38,30 @@ $ yarn run test
 ![select a demo component][component-demo-screenshot]
 
 
+## Adding a Component
+
+> NOTE: You can also use the [yeoman generator][generator] to quickly scaffold a new component
+
+1. Create a directory using the component name: `src/lib/src/button/`
+    - Necessary files:
+      - `button.module.ts`
+          - Class name: `TsButtonModule`
+      - `button.component.ts`
+          - Class name: `TsButtonComponent`
+      - `button.component.scss`
+      - `button.component.html`
+1. Import **and** export `button.component.ts` inside `button.module.ts`
+1. Add `TsButtonComponent` to the exports **and** declarations of `button.module.ts`.
+1. Import `TsButtonModule` in `src/lib/src/module.ts` and add it to imports **and** exports array.
+1. Export `TsButtonModule` from `src/lib/index.ts`.
+1. Comment all methods, constants & `@Input`s using the supported [JSDoc style][compodoc_comments].
+1. Add a usage example in the component documentation with every possible input included.
+1. Document styles using [nucleus comments][nucleus_annotation].
+1. Run `yarn run docs` to generate all documentation.
+1. Add the new component to available scopes in `tooling/cz-config.js`
+1. Update the status for the component in the [components table](#components)
+
+
 ### Branching
 
 Note: `master` is **always deployable**.
