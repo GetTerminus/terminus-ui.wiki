@@ -15,3 +15,6 @@
 - [Honeycomb (Redgate)](http://honeycomb.red-gate.com/)
 - [City of Boston](https://cob-patterns-staging.herokuapp.com)
 - [Ant](https://ant.design/)
+- [Onsen](https://onsen.io/angular2/)
+- [Vaadin](https://vaadin.com/elements)
+- [NGSemantic](https://ng-semantic.herokuapp.com/#/)
