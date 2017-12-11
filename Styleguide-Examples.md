@@ -18,3 +18,4 @@
 - [Onsen](https://onsen.io/angular2/)
 - [Vaadin](https://vaadin.com/elements)
 - [NGSemantic](https://ng-semantic.herokuapp.com/#/)
+- [Clarity](https://vmware.github.io/clarity/)
