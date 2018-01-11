@@ -17,6 +17,7 @@
 - [An introduction to interaction flows](https://uxplanet.org/an-introduction-to-interaction-flows-a4f783402529)
 - ['How Do I' practice cards activity](https://medium.com/eightshapes-llc/how-do-i-practice-cards-activity-60d6ffe42be3)
 - [Is the static logo dead?](https://designshack.net/articles/graphics/is-the-static-logo-dead/)
+- [Scaling design: The start of system thinking](https://about.gitlab.com/2017/12/12/gitlab-design-library/)
 
 # Examples
 
