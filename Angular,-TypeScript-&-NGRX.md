@@ -28,6 +28,7 @@
 - [About Angular Metadata](https://gist.github.com/chuckjaz/65dcc2fd5f4f5463e492ed0cb93bca60)
 - [ng-content: The hidden docs](https://medium.com/claritydesignsystem/ng-content-the-hidden-docs-96a29d70d11b)
 - [Angular Complex Routes](http://vsavkin.tumblr.com/post/146722301646/angular-router-empty-paths-componentless-routes)
+- [Road to Mastering NGRX Store](https://medium.com/@jonyeezs/road-to-mastering-ngrx-store-340bf9b6ca37
 
 ### TypeScript
 
