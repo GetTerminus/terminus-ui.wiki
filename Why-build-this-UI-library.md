@@ -11,6 +11,7 @@
 9. Changes to UI components are inevitable
 10. The entire company needs access to our design decisions
 11. Customers should have a consistent experience when interacting with the Terminus brand.
+12. We have a team of engineers who have very little exposure to things like accessibility.
 
 
 # Solutions
@@ -22,10 +23,10 @@
 - (5) Unit tests
 - (5|6) End to End tests
 - (5|6) Integration tests for the UI library
-- (7|8|9) Completely custom components (`<ts-button></ts-button>`)
+- (7|8|9|12) Completely custom components (`<ts-button></ts-button>`)
   - No HTML/CSS/etc written 98% of the time
   - Enforce our design patterns (i.e. don't expose the option to change button padding)
-- (3|7|9|11) Separated UI library
+- (3|7|9|11|12) Separated UI library
   - Completely change the implementation of a feature without updating code throughout the core app
 - (8) Explicit structure for styles (OOCSS/BEM)
   - Changing the encapsulation of an Angular component doesn't break styles
