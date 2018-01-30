@@ -7,11 +7,8 @@ $ yarn run setup
 # Start the demo project and watch demo and lib files for changes
 $ yarn run start
 
-# Generate TypeScript and SCSS docs
+# Generate TypeScript, SCSS docs and update README table of contents
 $ yarn run docs
-
-# Update the README table of contents
-$ yarn run docs:toc
 
 # Build the library
 $ yarn run build
@@ -24,6 +21,9 @@ $ yarn run lint
 
 # Run all TypeScript tests
 $ yarn run test
+
+# Run all TypeScript tests and output coverage
+$ yarn run test:ci
 ```
 
 > Check [package.json][pkg-json] for all available commands
@@ -33,10 +33,9 @@ $ yarn run test
 
 1. `yarn install && yarn run start`
 2. Navigate to `http://localhost:4300/components/`
-3. Select a component from the menu
+3. Select a component from the menu (top right)
 
-![select a demo component][component-demo-screenshot]
-
+![screen shot 2018-01-30 at 11 10 22 am](https://user-images.githubusercontent.com/270193/35576969-67e0eab6-05ae-11e8-9c38-7d44bcf2c848.png)
 
 ## Adding a Component
 
