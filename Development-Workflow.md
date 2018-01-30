@@ -234,8 +234,8 @@ machines.
     /**
      * Get a customer by ID
      *
-     * @param {string} customerId
-     * @return {object} customer
+     * @param customerId - The customer's ID
+     * @return The customer object
      */
     ```
 
