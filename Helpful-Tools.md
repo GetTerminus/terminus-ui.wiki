@@ -23,6 +23,8 @@
 1. [Hub for Git][hub]
     - Hub is a command line tool that wraps git in order to extend it with extra features and commands
     that make working with GitHub easier.
+1. [Augury](https://augury.angular.io/)
+    - Augury helps Angular 2.0 developers visualize the application through component trees, and visual debugging tools.
 1. [KeepingYouAwake][keeping-you-awake]
     - A Caffeine clone for macOS Yosemite, El Capitan and Sierra.
 1. [Npm Task List][ntl]
