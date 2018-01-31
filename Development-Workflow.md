@@ -24,6 +24,10 @@ $ yarn run test
 
 # Run all TypeScript tests and output coverage
 $ yarn run test:ci
+
+# Add yourself as a contributor
+# See contribution types here: http://bnj.bz/3C1S0A0d1c3U
+$ yarn run contributors:add [your-github-handle] [contribution-type]
 ```
 
 > Check [package.json][pkg-json] for all available commands
