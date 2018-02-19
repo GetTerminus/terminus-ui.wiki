@@ -29,12 +29,14 @@
 - [ng-content: The hidden docs](https://medium.com/claritydesignsystem/ng-content-the-hidden-docs-96a29d70d11b)
 - [Angular Complex Routes](http://vsavkin.tumblr.com/post/146722301646/angular-router-empty-paths-componentless-routes)
 - [Road to Mastering NGRX Store](https://medium.com/@jonyeezs/road-to-mastering-ngrx-store-340bf9b6ca37)
+- [Visual Guide to @Host, @Self & @Optional](https://medium.com/@tomsu/self-or-optional-host-the-visual-guide-to-angular-di-decorators-73fbbb5c8658)
 
 ### TypeScript
 
 - [Advanced TypeScript](https://app.pluralsight.com/library/courses/typescript-advanced)
 - [Understanding Lookup Types in TS](https://egghead.io/lessons/understand-lookup-types-in-typescript)
 - [TypeScript playground](https://www.typescriptlang.org/play/index.html)
+
 
 ### Possible Resources
 
