@@ -174,7 +174,7 @@ Learn more about the automatic versioning tools we use:
 
 All projects should pass all available linters _before_ committing.
 
-TypeScript projects use TSLint, JavaScript projects use ESLint, and SASS/SCSS projects use SASSLint.
+TypeScript projects use TSLint, JavaScript projects use ESLint, and SASS/SCSS projects use Stylelint.
 
 To edit configuration, look for the files `tslint.json`, `.eslintrc`, or `.sass-lint.yml`. **These
 files should not be edited without a discussion with the team.**
