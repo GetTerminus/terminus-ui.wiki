@@ -5,7 +5,9 @@
 $ yarn run setup
 
 # Start the demo project and watch demo and lib files for changes
-$ yarn run start
+# $ yarn run start
+# NOTE: Currently our start command causes a hung server after quitting (tracked in #690). For now we can run this command directly:
+npx concurrently --kill-others-on-fail "yarn run build:watch" "yarn run build-demo:watch"
 
 # Generate TypeScript, SCSS docs and update README table of contents
 $ yarn run docs
@@ -59,7 +61,6 @@ $ yarn run contributors:add [your-github-handle] [contribution-type]
 1. Export `TsButtonModule` from `src/lib/index.ts`.
 1. Comment all methods, constants & `@Input`s using the supported [JSDoc style][compodoc_comments].
 1. Add a usage example in the component documentation with every possible input included.
-1. Document styles using [nucleus comments][nucleus_annotation].
 1. Run `yarn run docs` to generate all documentation.
 1. Add the new component to available scopes in `tooling/cz-config.js`
 1. Update the status for the component in the [components table](#components)
