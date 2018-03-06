@@ -218,12 +218,12 @@ When it is time merge a branch into `master`, create a pull request from the fea
 Releases are handled automatically when code is merged to master. Never merge code to master that is
 not production ready!
 
-1. [Semantic Release][semantic_release] looks at all commits since the last tag on master
+1. [Semantic Release][semantic-release] looks at all commits since the last tag on master
 1. Based on those commits it will [bump the version number appropriately][semver]
 1. A changelog is generated in the release notes on [Github][ui-github]
 1. The new version is published to [NPM][ui-npm]
 
-> You can view the currently published files using the [unpkg cdn][unpkg-terminus].
+> You can view the currently published files using the [unpkg CDN][unpkg-terminus].
 
 ### Code Comments
 
@@ -257,7 +257,7 @@ machines.
     ```
 
 1. All engineers should do their best to never need most of these note types. However, if needed,
-  _always_ include the reason the notes is needed. Remember, more information is better!
+  _always_ include the reason the note is needed. Remember, more information is better!
 
 
 ## Issues
@@ -339,11 +339,10 @@ machines.
 [saucelab_platforms]: https://saucelabs.com/platforms
 [compodoc]: https://compodoc.github.io/website/
 [compodoc_comments]: https://compodoc.github.io/website/guides/comments.html
-[nucleus]: https://github.com/holidaypirates/nucleus/
-[nucleus_annotation]: https://holidaypirates.github.io/nucleus/annotation-reference.html
 [doctoc]: https://github.com/thlorenz/doctoc
 [codecov]: https://codecov.io
 [codecov_browser]: https://docs.codecov.io/docs/browser-extension
+[semantic-release]: https://github.com/semantic-release/semantic-release
 [semantic-release-video]: https://youtu.be/tc2UgG5L7WM
 [markdown]: https://daringfireball.net/projects/markdown/syntax
 [conventional-changelog]: https://github.com/conventional-changelog/conventional-changelog/blob/v0.5.3/conventions/angular.md
