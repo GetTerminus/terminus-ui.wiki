@@ -197,18 +197,18 @@ Look at the scripts section in the project's `package.json` for the command to r
 When it is time merge a branch into `master`, create a pull request from the feature into `master`.
 
 1. At the top of the pull request, link to the original issue.
+  - If the [ZenHub][zenhub] extension is installed in your browser, you can attach an issue to the PR via the built in controls
 1. If the pull request includes more than one item, include a high level list of what was done.
 1. If the pull request covers UI changes, include a GIF or image to clearly show the change (bonus
    points for before and after images).
-1. Request a review from someone on your team.
+1. Request a review from someone on the UI team (any code owners will be notified by default).
 1. A pull request may be opened before the work is complete. This makes it easier to get feedback
-   while the work is in progress. Include `WIP: ` at the beginning of the pull request title so that
-   it is not accidentally merged and `cc/ @mention` anyone that should take a look.
+   while the work is in progress. Include `WIP: ` at the beginning of the pull request title, add the `DO NOT MERGE` label so that it is not accidentally merged and `cc/ @mention` anyone that should take a look.
 1. There are two options to check for merge conflicts between your branch and master:
     - Create a pull request against master. (Note: This will cause any associated CI service to
       begin building the feature branch on every push)
     - Use GitHub's compare view:
-    `https://github.com/GetTerminus/terminus-ui/compare/featureBranch...master`
+    `https://github.com/GetTerminus/terminus-ui/compare/your-branch-name...master`
 1. The pull request body, just like the issue body, is the single source of truth. Any discussions,
    decisions or relevant information should be added to the pull request body immediately.
 
@@ -357,3 +357,4 @@ machines.
 [unpkg-terminus]: https://unpkg.com/@terminus/ui/
 [pkg-json]: https://github.com/GetTerminus/terminus-ui/blob/master/package.json
 [jest]: https://facebook.github.io/jest/
+[zenhub]: https://www.zenhub.com/
