@@ -316,7 +316,10 @@ machines.
    development Slack channel.
 
 
+🎉 Happy Coding! 🎉
 
+
+<!-- LINKS -->
 
 [compodoc-badge]: https://rawgit.com/GetTerminus/terminus-ui/master/docs/typescript/images/coverage-badge.svg
 [docs-url]: https://getterminus.github.io/terminus-ui/
