@@ -187,7 +187,7 @@ Look at the scripts section in the project's `package.json` for the command to r
 All projects should work towards full test coverage. This is often not practical in a quickly
 changing software startup, but a project should never dip below 80% coverage.
 
-All projects use a combination of Jasmine and Karma for unit tests.
+We use [Jest][jest] for unit tests.
 
 Look at the scripts section in the project's `package.json` for the command to run tests.
 
@@ -356,3 +356,4 @@ machines.
 [component-demo-screenshot]: https://user-images.githubusercontent.com/270193/28672864-f05b73cc-72ae-11e7-8ead-efd1ee008f43.png
 [unpkg-terminus]: https://unpkg.com/@terminus/ui/
 [pkg-json]: https://github.com/GetTerminus/terminus-ui/blob/master/package.json
+[jest]: https://facebook.github.io/jest/
