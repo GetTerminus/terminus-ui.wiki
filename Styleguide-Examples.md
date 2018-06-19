@@ -38,3 +38,4 @@
 - [Yelp](https://www.yelp.com/styleguide)
 - [Zendesk](https://garden.zendesk.com/)
 - [Vaadin](https://vaadin.com/components/vaadin-combo-box)
+- [Lens](http://www.bath.ac.uk/lens-design-system/index.html)
