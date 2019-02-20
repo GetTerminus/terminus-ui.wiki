@@ -34,7 +34,6 @@
 - [Spark](https://sparkdesignsystem.com/)
 - [Starbucks](https://www.starbucks.com/static/reference/styleguide/)
 - [Vaadin](https://vaadin.com/elements)
-- [Vue Design System](https://vueds.com/)
 - [Yelp](https://www.yelp.com/styleguide)
 - [Zendesk](https://garden.zendesk.com/)
 - [Vaadin](https://vaadin.com/components/vaadin-combo-box)
