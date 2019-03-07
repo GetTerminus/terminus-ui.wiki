@@ -57,4 +57,3 @@
 - [Normalizr](https://github.com/paularmstrong/normalizr)
 - [ImmutableJS](https://facebook.github.io/immutable-js)
 - [Creating your own application template for Angular CLI](https://medium.com/@feloy/creating-your-own-application-template-for-angular-cli-95e22319cc24)
-- [Curated OSS Angular Software](https://angulardoc.org/)
