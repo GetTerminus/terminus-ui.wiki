@@ -17,7 +17,6 @@
 
 - [BackstopJS](https://github.com/garris/BackstopJS)
 - [Visual regression testing Angular applications](https://davidwalsh.name/visual-regression-testing-angular-applications)
-- [Phantom CSS](https://github.com/Huddle/PhantomCSS)
 - [Getting started with visual regression testing using Intern and Sauce Labs](https://saucelabs.com/blog/getting-started-with-visual-regression-testing-using-intern-and-sauce-labs)
 - [Headless Chrome](https://developers.google.com/web/updates/2017/04/headless-chrome)
 - [How we automate mobile and web projects at Shyp with CircleCI](https://circleci.com/blog/how-we-automate-mobile-and-web-projects-at-shyp-with-circleci)
