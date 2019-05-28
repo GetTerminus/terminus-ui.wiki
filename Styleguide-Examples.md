@@ -29,6 +29,7 @@
 - [Onsen](https://onsen.io/angular2/)
 - [Oxford](https://www.ox.ac.uk/public-affairs/style-guide/digital-style-guide?wssl=1)
 - [Pivotal](https://styleguide.pivotal.io/)
+- [Polaris (Shopify)](https://polaris.shopify.com/)
 - [Salesforce](https://www.lightningdesignsystem.com/)
 - [Spark](https://sparkdesignsystem.com/)
 - [Starbucks](https://www.starbucks.com/static/reference/styleguide/)
