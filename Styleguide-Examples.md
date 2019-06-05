@@ -25,6 +25,7 @@
 - [Mozilla Sandstone](https://www.mozilla.org/en-US/styleguide/websites/sandstone)
 - [Nacho (Trello)](https://design.trello.com)
 - [NGSemantic](https://ng-semantic.herokuapp.com/#/)
+- [NGX-UI](https://swimlane.github.io/ngx-ui)
 - [Onsen](https://onsen.io/angular2/)
 - [Oxford](https://www.ox.ac.uk/public-affairs/style-guide/digital-style-guide?wssl=1)
 - [Pajamas (GitLab)](https://design.gitlab.com)
